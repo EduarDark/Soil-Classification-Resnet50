@@ -126,39 +126,7 @@ F1 Score: XX.XX%
 └── .gitignore
 ```
 
----
 
-## Instalación
-
-1. Clonar el repositorio
-
-```bash
-git clone https://github.com/TU_USUARIO/NOMBRE_DEL_REPOSITORIO.git
-```
-
-2. Abrir el notebook en Google Colab.
-
-3. Descargar el dataset desde Kaggle.
-
-4. Configurar las rutas del dataset.
-
-5. Ejecutar las celdas en orden.
-
----
-
-## Requisitos
-
-- Python 3.10+
-- Google Colab
-- GPU (recomendado)
-
-Instalar dependencias:
-
-```bash
-pip install torch torchvision scikit-learn pandas matplotlib pillow
-```
-
----
 
 ## Autor
 
